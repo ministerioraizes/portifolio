@@ -73,6 +73,12 @@
 .pf-link { font-size: .8rem; font-weight: 600; color: var(--gold-light); display: inline-flex; align-items: center; gap: 7px; transition: var(--trans); }
 .pf-link:hover { color: var(--gold-shine); }
 .pf-ep-next { border-style: dashed; }
+.pf-single { grid-column: 1 / -1; flex-direction: row; }
+.pf-single-img { flex: 0 0 48%; display: block; }
+.pf-single .pf-ep-cover { height: 100%; aspect-ratio: 16 / 9; }
+.pf-single .pf-ep-body { justify-content: center; padding: 28px 34px; }
+.pf-single .pf-ep-name { font-size: 1.6rem; }
+.pf-single-desc { font-size: .92rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 16px; }
 .pf-platforms { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-top: 44px; }
 .pf-platforms-lbl { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--text-muted); margin-right: 6px; }
 
@@ -132,6 +138,8 @@
 }
 @media (max-width: 560px) {
   .pf-disco { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto; }
+  .pf-single { flex-direction: column; }
+  .pf-single .pf-ep-body { padding: 20px; }
   .pf-stats .stat-num { font-size: 1.9rem; }
   .pf-lead { grid-template-columns: 110px 1fr; }
   .pf-lead-body { padding: 18px; }
@@ -169,6 +177,8 @@
   .pf-stats { grid-template-columns: repeat(3,1fr); }
   .pf-disco { grid-template-columns: repeat(4,1fr); gap: 10px; }
   .pf-ep-body { padding: 12px; }
+  .pf-single-img { flex-basis: 40%; }
+  .pf-single .pf-ep-body { padding: 14px 20px; }
   .ficha-grid { grid-template-columns: repeat(2,1fr); }
   .team-grid { grid-template-columns: repeat(3,1fr); }
   .team-img, .pf-lead-img { filter: none !important; }
